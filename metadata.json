@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCore AI",
+  "description": "Enterprise clinical decision support, smart queue management, prescription digitization, and inventory auto-substitution system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

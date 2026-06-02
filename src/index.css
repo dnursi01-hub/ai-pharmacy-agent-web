@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #005bbf;
+  --color-primary-container: #1a73e8;
+  --color-text-heading: #0d47a1;
+  --color-urgency-red: #e53935;
+  --color-warning-orange: #f57c00;
+  --color-tertiary: #006a5f;
+  --color-tertiary-container: #008678;
+  --color-surface-container-highest: #d7e4f5;
+  --color-inverse-surface: #26313f;
+  --color-surface-container-low: #eef4ff;
+  --color-border-subtle: #dde3ea;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Waveform animations used in Voice Agent */
+.waveform-bar {
+  animation: pulse-waveform 1.2s infinite ease-in-out;
+}
+@keyframes pulse-waveform {
+  0%, 100% { height: 12px; opacity: 0.5; }
+  50% { height: 56px; opacity: 1; }
+}
+
+/* Scan Line Animation used in OCR Pipeline */
+.scan-overlay {
+  background: linear-gradient(to bottom, transparent 0%, rgba(26, 115, 232, 0.15) 50%, transparent 100%);
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: -100%;
+  animation: scan-line 3s infinite linear;
+}
+@keyframes scan-line {
+  0% { top: -100%; }
+  100% { top: 100%; }
+}
+
+/* Pulse animation for active badges */
+.ai-pulse {
+  animation: bg-pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes bg-pulse-glow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
